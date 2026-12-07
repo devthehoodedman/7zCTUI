@@ -1,0 +1,19 @@
+# Compiled binary & object files
+7zctui
+*.o
+*.out
+
+# Debian build staging & output folders
+build/
+out/
+*.deb
+
+# Test archives & temporary files
+*.7z
+*.zip
+*.tar*
+*.rar
+*.gz
+*~
+*.swp
+.DS_Store

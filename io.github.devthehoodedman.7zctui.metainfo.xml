@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="console-application">
+  <id>io.github.devthehoodedman.7zctui</id>
+  <name>7zCTUI</name>
+  <summary>Lightweight ncurses terminal UI for 7z archives</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.devthehoodedman">
+    <name>Dev.thehoodedman</name>
+  </developer>
+  <url type="homepage">https://github.com/devthehoodedman</url>
+  <description>
+    <p>
+      7zCTUI is a lightweight terminal user interface (TUI) written in C using
+      ncurses for browsing directories and listing, extracting, or creating
+      archives with 7z.
+    </p>
+  </description>
+  <launchable type="desktop-id">7zctui.desktop</launchable>
+  <provides>
+    <binary>7zctui</binary>
+  </provides>
+  <releases>
+    <release version="1.0" date="2026-12-07">
+      <description>
+        <p>Initial 1.0 release with archive listing, extraction, creation, filtering, and Debian packaging.</p>
+      </description>
+    </release>
+  </releases>
+</component>
